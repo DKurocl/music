@@ -8,4 +8,5 @@
     <string name="shortcut_liked_long">Play liked songs</string>
     <string name="shortcut_search">Search</string>
     <string name="shortcut_search_long">Search your music</string>
+    <color name="ic_launcher_background">#FFFFFFFF</color>
 </resources>
